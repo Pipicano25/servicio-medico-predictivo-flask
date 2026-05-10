@@ -1,5 +1,11 @@
 # Servicio Médico con Flask y Docker
 
+**Equipo**:
+|Nombres |
+|---------|
+|Anderson Daniel Pipicano Ruiz|
+|Fredy Yamid Alvarez Palechor |
+
 ## 1. Finalidad de la solución
 
 Este proyecto implementa una solución mediante un servicio web que simula el uso de un modelo clínico.
